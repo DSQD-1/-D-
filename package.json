@@ -1,0 +1,9 @@
+{
+  "name": "dsq-rewards",
+  "version": "1.0.0",
+  "description": "DSQ Rewards Telegram Stars rewards bot",
+  "main": "index.js",
+  "scripts": {"start": "node index.js", "check": "node --check index.js"},
+  "engines": {"node": ">=24"},
+  "dependencies": {"@libsql/client": "^0.15.15", "express": "^5.1.0"}
+}
